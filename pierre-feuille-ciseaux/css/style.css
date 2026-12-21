@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.score-box {
+  background-color: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 12px;
+  padding: 12px 24px;
+  min-width: 130px;
+}
+
+.score-box span {
+  display: block;
+  font-size: 0.9rem;
+  color: #4f46e5;
+  margin-bottom: 4px;
+}
+
+.score-box strong {
+  font-size: 2rem;
+  color: #1e1b4b;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.choice-btn {
+  padding: 14px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: 2px solid #4f46e5;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #4f46e5;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.choice-btn:hover {
+  background-color: #4f46e5;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.choice-btn:active {
+  transform: scale(0.97);
+}
+
+.result-area {
+  min-height: 70px;
+  margin-bottom: 24px;
+}
+
+#round-details {
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+#result-message {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.win {
+  color: #16a34a;
+}
+
+.lose {
+  color: #dc2626;
+}
+
+.draw {
+  color: #d97706;
+}
+
+.reset-btn {
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #e5e7eb;
+  color: #1f2937;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.reset-btn:hover {
+  background-color: #d1d5db;
+}
+
+/* Responsive pour petits écrans */
+@media (max-width: 480px) {
+  .choices {
+    flex-direction: column;
+  }
+
+  .choice-btn {
+    width: 100%;
+  }
+}
