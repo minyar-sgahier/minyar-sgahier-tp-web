@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minyar Sghaier — CV & Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- En-tête et navigation -->
+  <header id="accueil" class="entete">
+    <nav class="barnav" >
+      <a href="#accueil" class="marque">Minyar<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-theme" type="button">
+        Mode sombre
+      </button>
+    </nav>
+
+    <div class="presentation">
+      <img src="images/image.jpg" alt="Photo de profil de Minyar Sghaier" class="profile-pic">
+      <div class="presentation-txt">
+        <h1>Minyar Sghaier</h1>
+        <p class="sous-titre">Étudiante en 2<sup>e</sup> année BIS — ESEN La Manouba</p>
+        <p class="bio">
+          Passionnée par le développement web, la conception d'interfaces modernes et la gestion de projets numériques.
+        </p>
+        <a href="#contact" class="bouton-principale">Me contacter</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Formation -->
+    <section id="formation" class="section">
+      <h2>Formation</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Licence en Business Information Systems (BIS)</h3>
+          <p class="meta">ESEN — La Manouba | 2025 – Présent</p>
+          <p>2<sup>e</sup> année. Programmation Web (HTML/CSS/JS), Bases de données, Algorithmique et Systèmes d'information.</p>
+        </article>
+        <article class="card">
+          <h3>Baccalauréat</h3>
+          <p class="meta">Lycée | 2025</p>
+          <p>Diplôme obtenu avec succès.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Expériences / Stages -->
+    <section id="experiences" class="section2">
+      <h2>Expériences & Stages</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Projet académique — Développement Web</h3>
+          <p class="meta">ESEN La Manouba | 2026</p>
+          <p>Conception et mise en ligne de mini-projets front-end (Portfolio, Restaurant, To-Do List) avec Git et GitHub Pages.</p>
+        </article>
+        <article class="card">
+          <h3>Stage d'initiation</h3>
+          <p class="meta">À compléter</p>
+          <p>Découverte du milieu professionnel et participation aux tâches liées aux outils numériques.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section">
+      <h2>Compétences</h2>
+      <div class="skills-list">
+        <div class="skill">
+          <div class="skill-info">
+            <span>HTML5 / Sémantique</span>
+            <span>90%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill niveau-90"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>CSS3 (Flexbox, Grid, Responsive)</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill niveau-85"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>JavaScript (DOM, Événements, localStorage)</span>
+            <span>75%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill niveau-75"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>Git & GitHub Pages</span>
+            <span>80%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill niveau-80"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section-alt">
+      <h2>Mes Projets</h2>
+      <div class="cards-grid">
+        <article class="card project-card">
+          <h3>Site d'un Restaurant</h3>
+          <p>Site vitrine responsive avec carte des plats en Grid, menu hamburger mobile et formulaire de réservation validé en JS.</p>
+          <a href="../restaurant/index.html" class="project-link">Voir le projet →</a>
+        </article>
+        <article class="card project-card">
+          <h3>Application To-Do List</h3>
+          <p>Gestionnaire de tâches interactif avec ajout, suppression, compteur et sauvegarde automatique via localStorage.</p>
+          <a href="../todo-list/index.html" class="project-link">Voir le projet →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+    Vous pouvez aussi m'écrire directement :
+    <a href="mailto:ton.email@exemple.com">minouminyar542@gmail.com</a>
+  </p>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Envoyer</button>
+        <p id="form-feedback" class="form-feedback" ></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Minyar Sghaier — ESEN La Manouba. Tous droits réservés.</p>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="scroll-top" class="scroll-top" type="button" >↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
