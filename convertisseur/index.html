@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités et de devises</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Convertisseur</h1>
+    <p class="subtitle">Convertis facilement des longueurs, masses, températures et devises.</p>
+
+    <!-- Choix de la catégorie -->
+    <div class="field">
+      <label for="category">Catégorie</label>
+      <select id="category">
+        <option value="longueur">Longueur</option>
+        <option value="masse">Masse</option>
+        <option value="temperature">Température</option>
+        <option value="devises">Devises (TND, EUR, USD, GBP)</option>
+      </select>
+    </div>
+
+    <!-- Valeur à convertir -->
+    <div class="field">
+      <label for="input-value">Valeur à convertir</label>
+      <input type="text" id="input-value" placeholder="Ex : 100">
+    </div>
+
+    <!-- Unités de départ / arrivée + bouton inverser -->
+    <div class="units-row">
+      <div class="field">
+        <label for="from-unit">De</label>
+        <select id="from-unit"></select>
+      </div>
+
+      <button type="button" id="swap-btn" class="swap-btn" title="Inverser les unités">⇄</button>
+
+      <div class="field">
+        <label for="to-unit">Vers</label>
+        <select id="to-unit"></select>
+      </div>
+    </div>
+
+    <!-- Message d'erreur -->
+    <p id="error-message" class="error-message"></p>
+
+    <!-- Résultat affiché dynamiquement -->
+    <div class="result-box">
+      <span class="result-label">Résultat</span>
+      <p id="result-value">—</p>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
